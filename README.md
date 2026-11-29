@@ -1,60 +1,73 @@
 <div align="center">
 
-# 👋 Hi, I'm Patryk
+# Hi, I'm Patryk 👋
 
-### CS Student · Future Engineer / Programmer / Web Designer
+### Computer Science student · Software Engineer
 
-*Computer Science student at **Lublin University of Technology** 🎓*
+*Lublin University of Technology · Lublin, Poland*
 
 </div>
 
 ---
 
-## 🧑‍💻 About Me:
+## 🐧 About me
 
-I'm a passionate developer with a vision that goes beyond code. My goal is to build technologies that **change lives** — specifically, I dream of combining modern web interfaces with advanced **prosthetics and assistive technologies** for people with disabilities.
+I'm a 5th-semester Computer Science student at Lublin University of Technology and a certified IT technician, previously a web developer.
+I'm mostly interested in **Linux systems** and **automation**. I work mainly in **Python** and **C/C++**, and I use Linux Mint every day.
 
-I'm fascinated by **neurobiology** and the emerging frontier of **human-machine interfaces**, where software becomes a bridge to a fuller life.
+During my internship at **ACCREA Medical Robotics**, besides my main tasks, I prepared **GitLab CI/CD pipelines**.
+I also set up my own **self-hosted GitLab** on my own server for storing projects and practicing project management.
 
-> *"Engineering is not just about solving problems — it's about giving people back what they've lost."*
+My goal is to learn how to deploy and maintain software on servers and how to manage projects, and to learn **.NET**, while combining work with my studies.
 
 ---
 
-## 🛠️ Known Technologies:
+## 🛠️ Tools I've worked with
 
-### Languages:
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-
-### Libraries & Runtime Environments:
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-
-### Databases & Data:
-
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Data Modeling](https://img.shields.io/badge/Data%20Modeling-FF6B6B?style=for-the-badge&logo=databricks&logoColor=white)
-
----
-
-## 🔭 Passions & Interests:
-
-| | Area | What Drives Me |
-|---|---|---|
-| 🌐 | **Web Development** | Building responsive, user-centric applications with clean architecture |
-| 🗄️ | **Database Design** | Structuring efficient, scalable data solutions that power great software |
-| 🧩 | **Problem Solving** | Crafting algorithms and engineering solutions that make a real difference |
-| 🧠 | **Neurobiology** | Exploring the intersection of the human brain and machine intelligence |
-| 🦾 | **Assistive Tech** | Designing interfaces for advanced prosthetics and human-machine systems |
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+-
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logoColor=white)
+![T-SQL](https://img.shields.io/badge/T--SQL-CC2927?style=for-the-badge&logoColor=white)
+-
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+-
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
 ---
 
-## 🚀 How I see my future . . .
+## 🧩 Recent projects
 
-I want to advance technologies that have a **real impact** on the world. In the future, I hope to combine my passion for web development with the design and development of **advanced prosthetics for people with disabilities**.
+- **Pat-Chat** – a simplified Facebook clone *(university project)*.
+- **Sys-Panel** – a monitor showing current CPU, RAM, disk and network usage.
+- **Space Invaders** – a replica of the game prepared for the Olimex SAM7-EX256 board *(university project)*.
 
-The intersection of **neurobiology**, **software engineering**, and **hardware design** is where I want to build my career — creating systems that don't just work, but truly improve us - people.
+---
+
+## 📜 Certifications
+
+- **Red Hat:** Getting Started with Linux Fundamentals (RH104), 2025
+- **Cisco Networking Academy:**
+  - PCAP: Programming Essentials in Python, 2023
+  - CLA: Programming Essentials in C, 2023
+  - CPA: Programming Essentials in C++, 2023
+
+---
+
+## 🎯 Next on my list
+
+- Red Hat System Administration I & II (RH124, RH134) on the way to RHCSA
+- Metrics and dashboards with **Prometheus**
+- Learning **.NET**
+
+---
+
+<div align="center">
+
+📫 **pat.wasilewski04@gmail.com**
+
+</div>
